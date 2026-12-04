@@ -1,4 +1,4 @@
-local URL = "PLAK_HIER_JE_RAW_GITHUB_LINK"
+local URL = "https://raw.githubusercontent.com/whosdissss/ElysiumHub/refs/heads/main/Elysiumhub.lua"
 
 local success, result = pcall(function()
     local source = game:HttpGet(URL)
